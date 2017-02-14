@@ -8,23 +8,23 @@ Here is how you build it:
 
 2. Go to where your eureka locates, and type: `git branch`. You should see 2 branches, Test1200rows and master.
 3. Switch to Test1200rows branch with command `git checkout Test1200rows`
-4. From you eureka folder, type command `cd eureka-protempa-etl/src/main/resources/tomcat-eureka-config/dbmigration'
+4. From you eureka folder, type command `cd eureka-protempa-etl/src/main/resources/tomcat-eureka-config/dbmigration`
    You will see a list of file:
-binary-operators-data.csv
-changelog-performance-testing.xml
-changelog-single-child-performance-testing.xml
-cohort-destinations-data.csv
-cohort-destinations-single-child-data.csv
-cohorts-data.csv
-cohorts-single-child-data.csv
-destinations-data.csv
-destinations-single-child-data.csv
-eureka-protempa-etl-changelog.xml
-literals-data.csv
-literals-single-child-data.csv
-nodes-data.csv
-nodes-single-child-data.csv
-tomcat7-run-inserts-changelog.xml
+* binary-operators-data.csv
+* changelog-performance-testing.xml
+* changelog-single-child-performance-testing.xml
+* cohort-destinations-data.csv
+* cohort-destinations-single-child-data.csv
+* cohorts-data.csv
+* cohorts-single-child-data.csv
+* destinations-data.csv
+* destinations-single-child-data.csv
+* eureka-protempa-etl-changelog.xml
+* literals-data.csv
+* literals-single-child-data.csv
+* nodes-data.csv
+* nodes-single-child-data.csv
+* tomcat7-run-inserts-changelog.xml
 
 Create a folder on your Desktop, Copy all 11 csv files to that folder.
 Don't open these files!
