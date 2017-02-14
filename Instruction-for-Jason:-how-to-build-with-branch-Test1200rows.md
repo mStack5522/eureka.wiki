@@ -27,14 +27,14 @@ Here is how you build it:
  **`tomcat7-run-inserts-changelog.xml`** Create a folder on your Desktop, Copy all 11 csv files to that folder.
 ## **Don't open csv files!** Excel has a bug, it will delete data from some csv files if you use your mouse to click to open. If you really want to see the content, use vi command from terminal to see.
 
-5. Modify **`changelog-performance-testing.xml`** file. Open this file, replace `<loadData>` tag's **`file`** attribute to the folder you just created.
+5. Modify **`changelog-performance-testing.xml`** file. Open this file, replace **`<loadData>`** tag's **`file`** attribute to the folder you just created.
 For example:
-This `<loadData **file**="/Users/miaoai/Desktop/TestingData/destinations-single-child-data.csv"`
+This `<loadData file="/Users/miaoai/Desktop/TestingData/destinations-single-child-data.csv"`
 should change to
-`<loadData **file**="/**Jason's folder location**/destinations-single-child-data.csv"` There are 6 loaddata tags in this file, replace all of them.
+`<loadData **file**="/**Jason's folder location**/destinations-single-child-data.csv"` There are 6 **`<loadData>`** tags in this file, replace all of them.
 
 6. Modify **`changelog-single-child-performance-testing.xml`** file. 
-There are 5 loaddata tags in this file, replace all of them as above as well
+There are 5 **`<loadData>`** tags in this file, replace all of them as above as well
 
 7. Now you are ready to build! go to your eureka folder, type in `mvn clean install` to build, and `mvn tomcat7:run` to run the app. After that, login, go to https://localhost:8443/eureka-webapp/protected/cohorthome, you will see the testing data there.
 
