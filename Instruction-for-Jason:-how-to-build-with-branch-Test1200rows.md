@@ -6,7 +6,7 @@ Here is how you build it:
 1. Go to https://github.com/candyam5522/eureka, and clone it with command:
  `git clone https://github.com/candyam5522/eureka.git`
 
-2. Go to where your eureka locates, and type: `git branch`. You should see 2 branches, `Test1200rows` and `master`.
+2. Go to where your eureka folder locates, and type command: `git branch`. You should see 2 branches, `Test1200rows` and `master`.
 3. Switch to Test1200rows branch with command `git checkout Test1200rows`
 4. From you eureka folder, type command `cd eureka-protempa-etl/src/main/resources/tomcat-eureka-config/dbmigration`
    You will see a list of file:
@@ -36,7 +36,7 @@ should change to
 6. Modify **`changelog-single-child-performance-testing.xml`** file. 
 There are 5 **`<loadData>`** tags in this file, replace the **`file`** attribute value in all of them as above as well
 
-7. Now you are ready to build! go to your eureka folder, type in `mvn clean install` to build, and `mvn tomcat7:run` to run the app. After that, login, go to https://localhost:8443/eureka-webapp/protected/cohorthome, you will see the testing data there.
+7. Now you are ready to build! go to where your eureka folder locates, type in `mvn clean install` to build, and `mvn tomcat7:run` to run the app. After that, login, go to https://localhost:8443/eureka-webapp/protected/cohorthome, you will see the testing data there.
 
 
 
