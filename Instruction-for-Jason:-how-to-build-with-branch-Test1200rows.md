@@ -33,7 +33,7 @@ This `<loadData file="/Users/miaoai/Desktop/TestingData/destinations-single-chil
 should change to
 `<loadData file="/**Jason's folder location**/destinations-single-child-data.csv"` There are 6 loaddata tags in this file, replace all of them.
 
-6. Modify **`changelog-single-child-performance-testing`** file. 
+6. Modify **`changelog-single-child-performance-testing.xml`** file. 
 There are 5 loaddata tags in this file, replace all of them as above as well
 
 7. Now you are ready to build! go to your eureka folder, type in `mvn clean install` to build, and `mvn tomcat7:run` to run the app. After that, login, go to https://localhost:8443/eureka-webapp/protected/cohorthome, you will see the testing data there.
