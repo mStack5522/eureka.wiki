@@ -10,8 +10,8 @@ Here is how you build it:
 3. Switch to Test1200rows branch with command `git checkout Test1200rows`
 4. From you eureka folder, type command `cd eureka-protempa-etl/src/main/resources/tomcat-eureka-config/dbmigration`
    You will see a list of file:
-* binary-operators-data.csv
-* changelog-performance-testing.xml
+     binary-operators-data.csv
+     changelog-performance-testing.xml
 * changelog-single-child-performance-testing.xml
 * cohort-destinations-data.csv
 * cohort-destinations-single-child-data.csv
