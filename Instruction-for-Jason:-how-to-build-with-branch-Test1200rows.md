@@ -24,18 +24,14 @@ Here is how you build it:
  **`literals-single-child-data.csv`**
  **`nodes-data.csv`**
  **`nodes-single-child-data.csv`**
- **`tomcat7-run-inserts-changelog.xml`**
-
-Create a folder on your Desktop, Copy all 11 csv files to that folder.
+ **`tomcat7-run-inserts-changelog.xml`** Create a folder on your Desktop, Copy all 11 csv files to that folder.
 Don't open these files!
 
 5. Modify changelog-performance-testing.xml file. Open this file, replace <loadData> tag's file location to the folder you just created.
 For example:
 This `<loadData file="/Users/miaoai/Desktop/TestingData/destinations-single-child-data.csv"`
 should change to
-<loadData file="/**Jason's folder location**/destinations-single-child-data.csv"
-
-There are 6 loaddata tags in this file, replace all of them.
+`<loadData file="/**Jason's folder location**/destinations-single-child-data.csv"` There are 6 loaddata tags in this file, replace all of them.
 
 6. Modify changelog-single-child-performance-testing file. 
 There are 5 loaddata tags in this file, replace all of them as above as well
