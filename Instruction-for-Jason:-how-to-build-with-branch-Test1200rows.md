@@ -31,7 +31,7 @@ Here is how you build it:
 For example:
 This `<loadData file="/Users/miaoai/Desktop/TestingData/destinations-single-child-data.csv"`
 should change to
-`<loadData **file**="/**Jason's folder location**/destinations-single-child-data.csv"` There are 6 **`<loadData>`** tags in this file, replace all of them.
+`<loadData file="/Jason's folder location/destinations-single-child-data.csv"` There are 6 **`<loadData>`** tags in this file, replace all of them.
 
 6. Modify **`changelog-single-child-performance-testing.xml`** file. 
 There are 5 **`<loadData>`** tags in this file, replace all of them as above as well
