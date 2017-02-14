@@ -24,7 +24,7 @@ Here is how you build it:
  **`literals-single-child-data.csv`**
  **`nodes-data.csv`**
  **`nodes-single-child-data.csv`**
- **`tomcat7-run-inserts-changelog.xml`** Create a folder on your Desktop, Copy all 11 **csv** files to that folder.
+ **`tomcat7-run-inserts-changelog.xml`** Create a folder on your Desktop, copy all 11 **csv** files to that folder.
 ## **Don't open csv files!** Excel has a bug, it will delete data from some csv files if you use your mouse to click to open. If you really want to see the content, use vi command from terminal to see.
 
 5. Modify **`changelog-performance-testing.xml`** file. Open this file, replace **`<loadData>`** tag's **`file`** attribute to the folder you just created.
