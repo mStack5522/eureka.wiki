@@ -6,7 +6,7 @@ Here is how you build it:
 1. Go to https://github.com/candyam5522/eureka, and clone it with command:
  `git clone https://github.com/candyam5522/eureka.git`
 
-2. Go to where your eureka locates, and type: `git branch`. You should see 2 branches, Test1200rows and master.
+2. Go to where your eureka locates, and type: `git branch`. You should see 2 branches, `Test1200rows` and `master`.
 3. Switch to Test1200rows branch with command `git checkout Test1200rows`
 4. From you eureka folder, type command `cd eureka-protempa-etl/src/main/resources/tomcat-eureka-config/dbmigration`
    You will see a list of file:
